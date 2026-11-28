@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echo · Privacy Policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a class="brand" href="./">echo</a>
+<h1 id="echo-privacy-policy">Echo Privacy Policy</h1>
+<p><em>Effective date: 28 November 2026 (Echo 0.7)</em></p>
+<p>Echo ("the app") is made by <strong>Sundo Platforms Inc</strong> ("we", "us"), Philippines. Contact: <strong><a href="mailto:developer@sundoplatforms.com">developer@sundoplatforms.com</a></strong>.</p>
+<h2 id="the-short-version">The short version</h2>
+<ul>
+<li><strong>Your notes stay on your phone.</strong> Echo has no account and no servers that receive your notes, voice recordings, photos, files, reminders, calendar notes or Echoes.</li>
+<li><strong>No ads, no analytics SDKs, no selling or sharing of your data.</strong></li>
+<li>To deliver app updates, Echo checks our update service (run by Expo) with a random install ID. It contains nothing about you or your notes.</li>
+<li>You can export all your notes at any time, and uninstalling Echo deletes them from the phone.</li>
+</ul>
+<h2 id="1-what-stays-on-your-phone">1. What stays on your phone</h2>
+<p>Everything you put into Echo is stored only on your device, in the app's private storage:</p>
+<ul>
+<li>notes you type (including formatting), voice recordings and their transcripts, photos and files (PDFs, documents…) you attach;</li>
+<li>the calendar days you put notes on, and archived notes;</li>
+<li>reminders, checklists and suggestions Echo makes from your notes;</li>
+<li>Echoes (old notes Echo brings back) and your reactions to them (Keep, Let go…);</li>
+<li>settings and small diagnostics (start-up times, crash reports <strong>without note text</strong>).</li>
+</ul>
+<p>Echo works out dates, amounts, lists, suggestions and Echoes <strong>on the phone</strong>. Turning voice into text also happens <strong>on the phone</strong>: either with your phone's own offline speech engine (for example Google's, when the phone has it) or with Echo's speech pack (see section 3). Echo never sends your recordings or notes to a speech service.</p>
+<p><strong>Private notes:</strong> the words of a note you make private are encrypted on the phone (AES-256), with a key kept in your phone's secure keystore. They open only after your phone's own lock (fingerprint, face, PIN or pattern). Echo never sees your fingerprint, face or PIN: your phone checks them and only tells Echo yes or no. Photos and files inside a private note are not encrypted yet. If you uninstall Echo, the key is gone and private notes can't be opened.</p>
+<p>We cannot see, read or recover your notes.</p>
+<h2 id="2-what-leaves-your-phone">2. What leaves your phone</h2>
+<p>Only these, none of which contain your notes:</p>
+<table>
+<thead>
+<tr class="header">
+<th>What</th>
+<th>Sent to</th>
+<th>Why</th>
+<th>What's sent</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>App update checks</td>
+<td>Expo (our update provider, "EAS Update"), USA</td>
+<td>To deliver fixes without a full app-store update</td>
+<td>A random ID created on your phone for this installation (not linked to your account, hardware or identity), the app and platform version, and, if an update fails, an error message and update ID. Your IP address is visible to the server, as with any internet request.</td>
+</tr>
+<tr class="even">
+<td>Speech pack download (only if you tap it)</td>
+<td>Hugging Face (file host), USA</td>
+<td>To download the offline speech model</td>
+<td>A normal file download request (your IP address is visible to the server). Nothing about you or your notes.</td>
+</tr>
+<tr class="odd">
+<td>Things you choose to share</td>
+<td>Whoever you choose</td>
+<td>Export, Share diagnostics</td>
+<td>Exactly what you share.</td>
+</tr>
+</tbody>
+</table>
+<p>Google Play and your phone's maker may collect their own data about app installs and crashes under their own policies.</p>
+<h2 id="3-echos-speech-pack">3. Echo's speech pack</h2>
+<p>If your phone can't turn voice into text by itself, Echo offers a free download (about 32 MB) of a speech model that runs on your phone. It is downloaded only when you tap <strong>Download speech pack</strong>, on Wi-Fi unless you choose otherwise, and Echo checks the file's fingerprint before using it. You can remove it in <strong>About Echo</strong>.</p>
+<h2 id="4-permissions-echo-asks-for">4. Permissions Echo asks for</h2>
+<p>Echo asks only when you first use a feature, and works without any of them:</p>
+<ul>
+<li><strong>Microphone</strong>: to record voice notes. Recordings are stored on your phone.</li>
+<li><strong>Camera / photos</strong>: to add photos to a note. Echo keeps its own copy on your phone.</li>
+<li><strong>Files</strong>: when you attach a file, you pick it in your phone's file picker; Echo keeps a copy of only that file. Opening it hands that one file to an app you choose (for example a PDF viewer).</li>
+<li><strong>Fingerprint / face / screen lock</strong>: to open private notes. Handled by your phone; nothing is stored by Echo.</li>
+<li><strong>Notifications</strong>: for reminders you set and a few Echoes a day (never during quiet hours, 10 PM–7 AM by default).</li>
+<li><strong>Alarms &amp; reminders (Android 12+)</strong>: optional, so reminders arrive on time.</li>
+<li><strong>Speech recognition</strong>: to use your phone's offline speech engine.</li>
+</ul>
+<h2 id="5-your-choices-and-rights">5. Your choices and rights</h2>
+<ul>
+<li><strong>Export</strong>: Library → share icon, or About → Export, gives you all your notes as a Markdown file.</li>
+<li><strong>Delete</strong>: delete any note (swipe left or long-press in Library); archive hides a note without deleting it; "Let go" stops an Echo; uninstalling the app deletes everything Echo stored on the phone. Because we hold no copy, there is nothing for us to delete on our side.</li>
+<li>Under the <strong>Data Privacy Act of 2012 (Republic Act No. 10173)</strong> you have rights to be informed, to access, to object, to erasure, to correct and to data portability. Since your notes never reach us, you exercise most of these directly in the app; for anything else, email us.</li>
+<li>Complaints may also be filed with the <strong>National Privacy Commission</strong> (privacy.gov.ph).</li>
+</ul>
+<h2 id="6-children">6. Children</h2>
+<p>Echo is not directed at children under 13 and we don't knowingly collect any of their information. (We don't collect notes from anyone.)</p>
+<h2 id="7-security">7. Security</h2>
+<p>Your notes are kept in the app's private storage, which other apps can't read. Update checks and downloads use encrypted connections (HTTPS). A future version may add optional backup and sync; if it does, notes will be <strong>end-to-end encrypted</strong> before leaving your phone, and this policy will be updated before that feature is available.</p>
+<h2 id="8-changes">8. Changes</h2>
+<p>If we change this policy we'll update the date above and, for important changes, tell you in the app before they take effect.</p>
+<h2 id="9-contact">9. Contact</h2>
+<p>Sundo Platforms Inc · <a href="mailto:developer@sundoplatforms.com">developer@sundoplatforms.com</a> · Philippines</p>
+</main>
+</body>
+</html>
